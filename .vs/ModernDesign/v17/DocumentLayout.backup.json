@@ -78,44 +78,22 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 15,
+          "SelectedChildIndex": 1,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FeaturedView.xaml",
-              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\FeaturedView.xaml",
-              "RelativeDocumentMoniker": "ModernDesign\\MVVM\\View\\FeaturedView.xaml",
-              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\FeaturedView.xaml",
-              "RelativeToolTip": "ModernDesign\\MVVM\\View\\FeaturedView.xaml",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ModernDesign\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MainWindow.xaml",
+              "RelativeToolTip": "ModernDesign\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-29T21:34:25.551Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FeaturedViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
-              "RelativeDocumentMoniker": "ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
-              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
-              "RelativeToolTip": "ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T21:33:42.04Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "DiscoveryView.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
-              "RelativeDocumentMoniker": "ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
-              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
-              "RelativeToolTip": "ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T20:47:17.916Z",
+              "WhenOpened": "2025-08-29T02:29:40.144Z",
               "EditorCaption": ""
             },
             {
@@ -128,8 +106,7 @@
               "RelativeToolTip": "ModernDesign\\MVVM\\ViewModel\\DiscoveryViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T20:37:55.666Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T20:37:55.666Z"
             },
             {
               "$type": "Document",
@@ -140,8 +117,7 @@
               "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\DiscoveryView.xaml",
               "RelativeToolTip": "ModernDesign\\MVVM\\View\\DiscoveryView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-29T20:36:42.682Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T20:36:42.682Z"
             },
             {
               "$type": "Document",
@@ -153,8 +129,7 @@
               "RelativeToolTip": "ModernDesign\\AssemblyInfo.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T20:30:14.997Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T20:30:14.997Z"
             },
             {
               "$type": "Document",
@@ -166,8 +141,19 @@
               "RelativeToolTip": "ModernDesign\\MVVM\\View\\HomeView.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T20:22:52.506Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T20:22:52.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DiscoveryView.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
+              "RelativeDocumentMoniker": "ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
+              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
+              "RelativeToolTip": "ModernDesign\\MVVM\\View\\DiscoveryView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T20:47:17.916Z"
             },
             {
               "$type": "Document",
@@ -179,8 +165,30 @@
               "RelativeToolTip": "ModernDesign\\MVVM\\ViewModel\\HomeViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T19:26:13.091Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T19:26:13.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FeaturedViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
+              "RelativeDocumentMoniker": "ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
+              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
+              "RelativeToolTip": "ModernDesign\\MVVM\\ViewModel\\FeaturedViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T21:33:42.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FeaturedView.xaml",
+              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\FeaturedView.xaml",
+              "RelativeDocumentMoniker": "ModernDesign\\MVVM\\View\\FeaturedView.xaml",
+              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\FeaturedView.xaml",
+              "RelativeToolTip": "ModernDesign\\MVVM\\View\\FeaturedView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-29T21:34:25.551Z"
             },
             {
               "$type": "Document",
@@ -191,8 +199,7 @@
               "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MVVM\\View\\HomeView.xaml",
               "RelativeToolTip": "ModernDesign\\MVVM\\View\\HomeView.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-29T05:45:22.455Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T05:45:22.455Z"
             },
             {
               "$type": "Document",
@@ -204,8 +211,7 @@
               "RelativeToolTip": "ModernDesign\\MVVM\\ViewModel\\MainViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T05:42:40.643Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T05:42:40.643Z"
             },
             {
               "$type": "Document",
@@ -253,8 +259,7 @@
               "RelativeToolTip": "ModernDesign\\Core\\RelayCommand.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T02:36:27.292Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T02:36:27.292Z"
             },
             {
               "$type": "Document",
@@ -266,20 +271,7 @@
               "RelativeToolTip": "ModernDesign\\Core\\ObservableObject.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T02:32:52.931Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "ModernDesign\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\johnt\\source\\repos\\ModernDesign\\ModernDesign\\MainWindow.xaml",
-              "RelativeToolTip": "ModernDesign\\MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-29T02:29:40.144Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T02:32:52.931Z"
             },
             {
               "$type": "Document",
@@ -291,8 +283,7 @@
               "RelativeToolTip": "ModernDesign\\MainWindow.xaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-29T02:29:38.517Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-29T02:29:38.517Z"
             }
           ]
         }
